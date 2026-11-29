@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz Style & Créations</title>
+  <!-- Lien corrigé vers style3.css -->
+  <link rel="stylesheet" href="style3.css" />
+</head>
+<body>
+  <section class="quiz-wrapper" aria-label="Quiz style et créations">
+    <div class="quiz-header">
+      <span class="quiz-badge">Quiz Express • 5 questions</span>
+      <h1 class="quiz-title">Quel style de créations te ressemble ?</h1>
+      <p class="quiz-subtitle">Découvre l'ambiance et les pièces (stickers, étiquettes, carnets, affiches ou tirages) faites pour toi.</p>
+    </div>
+
+    <div class="progress-bar-wrap">
+      <div class="progress-bar-fill" id="progressBar"></div>
+    </div>
+
+    <div id="questionArea">
+      <div class="question-step" id="questionStep"></div>
+      <h2 class="question-text" id="questionText"></h2>
+      <div class="options-list" id="optionsList"></div>
+    </div>
+
+    <div class="result-box" id="resultBox">
+      <span class="result-tag" id="resultTag"></span>
+      <h2 class="result-title" id="resultTitle"></h2>
+      <p class="result-vibe" id="resultVibe"></p>
+      <div class="result-rec">
+        <strong>Ce qui te correspond le plus :</strong>
+        <p id="resultRec"></p>
+      </div>
+      <div class="result-actions">
+        <a href="#boutique" class="btn-primary" id="resultCta">Découvrir les créations</a>
+        <button type="button" class="btn-secondary" id="restartBtn">Refaire le quiz</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lien corrigé vers script3.js -->
+  <script src="script3.js"></script>
+</body>
+</html>
